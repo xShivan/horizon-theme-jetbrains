@@ -1,3 +1,5 @@
+
+
 # Horizon theme for JetBrains IDEs
 
 <p align="center">
@@ -14,7 +16,7 @@ This is a custom color scheme for [JetBrains IDEs](https://www.jetbrains.com/), 
 
 ## Installation
 
-Download horizon.icls file and import it at color scheme settings in your IDE.
+Download horizon.icls file and import it in color scheme settings in your IDE.
 
 ## Supporting the project
 
